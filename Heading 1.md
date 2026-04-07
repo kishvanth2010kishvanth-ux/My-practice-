@@ -33,6 +33,18 @@ create link using single square brackets []
 show image using ![]
 ![link by kish]()
 
+        
+~~for strike out~~
+- [ ] for untick
+- [x] for tick
+for formula H~2~O
+
+for exponents
+
+ x^2^ +  5x + y^3^ = ==4x==
+
+ 
+
 
 
 
